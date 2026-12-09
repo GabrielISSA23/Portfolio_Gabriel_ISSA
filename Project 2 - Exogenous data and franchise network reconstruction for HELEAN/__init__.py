@@ -1,0 +1,1 @@
+print("Le package Retail Network Optimization a été chargé")
