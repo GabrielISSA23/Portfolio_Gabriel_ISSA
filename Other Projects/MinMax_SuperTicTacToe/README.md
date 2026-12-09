@@ -1,4 +1,4 @@
-# Creation of a Minimax algorithm capable of playing Super Tic-Tac-Toe (C Project) 
+# Creation of a Minimax algorithm capable of playing Ultimate Tic-Tac-Toe (C Project) 
 
 ## Principle of the project 
 
