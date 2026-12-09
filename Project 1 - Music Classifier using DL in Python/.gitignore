@@ -1,0 +1,8 @@
+# Generated logs
+logs/*.log*
+
+# Trained artifacts (regenerate with `python main.py train`)
+train_results/*.keras
+train_results/*.joblib
+
+__pycache__/
