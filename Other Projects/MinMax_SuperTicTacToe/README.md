@@ -15,26 +15,6 @@ The project is mainly organized into two parts:
 - `bot_super_morpion/` contains the bot implementation, Super Tic-Tac-Toe-specific functions, and graphical generation files.
 - `fonctions_aux/` contains general-purpose functions used to represent a game state, build a decision tree, and implement the Minimax algorithm.
 
-The main directory structure is as follows:
-
-```text
-MinMax_SuperTicTacToe/
-├── README.md
-├── bot_super_morpion/
-│   ├── main.c
-│   ├── makefile
-│   ├── sm-bot.exe
-│   ├── morpion_to_S.c/.h
-│   ├── posGraphUltimate.c/.h
-│   ├── gestionGraphUltimate.c/.h
-│   └── morpionUlt.dot
-└── fonctions_aux/
-    ├── morpion.c/.h
-    ├── posGraph.c/.h
-    ├── minimax.c/.h
-    └── gestionGraph.c/.h
-```
-
 ### Main Bot Functions
 
 #### `main.c`
