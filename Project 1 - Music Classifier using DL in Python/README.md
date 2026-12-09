@@ -70,15 +70,4 @@ python main.py predict data/sample_tracks.csv -o predictions.csv
 `data/sample_tracks.csv` contains one track per genre taken from the test set,
 so these tracks were never seen during training.
 
-## Project structure
-
-```
-├── main.py               # command-line entry point (train / predict) and logging setup
-├── training_model.py     # data loading, preprocessing, model, training, evaluation
-├── predict.py            # loads the saved model and predicts new tracks
-├── data/
-│   ├── genre_v2.csv      # training dataset
-│   └── sample_tracks.csv # example input for predictions
-├── train_results/        # plots and saved model (generated)
-└── logs/                 # application logs (generated)
 ```
